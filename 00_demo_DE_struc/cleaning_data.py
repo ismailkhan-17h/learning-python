@@ -1,0 +1,1 @@
+# here we gonna clean the data by using sql or by aggreagation funcs of python
