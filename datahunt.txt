@@ -1,0 +1,20 @@
+print(bool("false"))    #true 
+"False" is a non-empty string. Python doesn't interpret the text as a Boolean
+
+#None` checks - Whether value is the None object (no value)
+
+print(~a) #unary bitwise NOT operator
+
+Python cannot convert "twenty five" into an integer.
+Not every conversion is possible
+
+raise ValueError  # Manually triggers an error if ID is already there
+
+there was no point in using try/except with a set,
+ because sets silently ignore duplicates without ever causing an error
+
+ isinstance() is a built-in Python function that checks whether an object belongs to a specified class or data type,
+  returning True or False
+isinstance(object, classinfo)
+
+A function can read a global variable, but assigning to a name inside a function normally creates a local variable unless you explicitly declare it global
