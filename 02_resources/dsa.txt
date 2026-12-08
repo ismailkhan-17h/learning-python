@@ -1,0 +1,42 @@
+lists:
+pop() from the end is efficient. Removing an element from the middle requires shifting later elements.
+append()
+extend()
+remove()
+clear()
+pop()
+pop(i)
+sorted() - when want to preserve the original data
+sort() - when no need the original order anymore
+sort(reverse=True) - for sorting desc to asc
+len()
+max()
+min()
+index()
+count()
+insert(i,)
+enumerate(iterable, start=0) - adds an automatic counter to an iterable
+zip() - pairs elements from two or more iterables (like lists, tuples, or strings)
+ into a single iterator of tuples based on their position.
+ all() - Check whether all values satisfy a condition
+ any() - Check whether at least one value satisfies a condition
+ Walrus Operator (:=) s formally called an assignment expression - assign a value to a variable and return that value at the exact same time
+  inside a larger expression (like an if statement, while loop, or list comprehension).
+
+
+Operation	Typical time complexity
+Access by index	O(1)
+Update by index	O(1)
+Append	O(1) amortized
+Pop from end	O(1)
+Insert at beginning	O(n)
+Insert in middle	O(n)
+Remove by value	O(n)
+Search using in	O(n)
+index()	O(n)
+sort()	O(n log n)
+len()	O(1)
+Slicing	O(k), where k is slice size
+
+Why does inserting at the beginning take O(n)?
+Python needs to shift the existing elements to make room for value/number
